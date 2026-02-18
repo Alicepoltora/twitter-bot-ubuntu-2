@@ -1,0 +1,12 @@
+{
+    "name": "twitter-bot-ubuntu",
+    "version": "1.0.0",
+    "description": "Twitter Bot optimized for long-running Ubuntu/VPS environments",
+    "main": "index.js",
+    "type": "module",
+    "dependencies": {
+        "@huggingface/inference": "^4.13.11",
+        "dotenv": "^17.2.4",
+        "twitter-api-v2": "^1.29.0"
+    }
+}
